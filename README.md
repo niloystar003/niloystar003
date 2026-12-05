@@ -75,7 +75,7 @@ CGPA: **3.94 / 4.00** · Graduated: **July 2026**
 - **Vice Chancellor's Award** — 6 consecutive semesters
 - **Dean's Award** — 2 times
 - **AI Powered Data Analytics Course** — Mastery.com.bd [2026]
-- **Sql Basic Certification** — HackerRank
+- **Sql (Basic) Certification** — HackerRank (2026)
 
 ## 📈 What I'm Focusing On
 
