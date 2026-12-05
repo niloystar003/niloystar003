@@ -21,7 +21,7 @@ I enjoy turning raw data into meaningful insights through analysis, visualizatio
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science and Engineering graduate from the **University of Asia Pacific**.
-- 📊 Interested in **Data Analytics, Business Intelligence, and data-driven decision-making**.
+- 📊 Interested in **Data Analytics, Business Intelligence Analyst, MIS Executive, and data-driven decision-making**.
 - 🧰 Working with **Excel, SQL, Python, and Power BI**.
 - 🔍 Interested in data cleaning, exploratory analysis, reporting, and dashboard development.
 - 🌱 Continuously learning through practical projects and structured coursework.
@@ -30,11 +30,12 @@ I enjoy turning raw data into meaningful insights through analysis, visualizatio
 
 | Area | Tools & Skills |
 |---|---|
-| Data Analysis | Microsoft Excel, Python |
+| Data Analysis | Microsoft Excel, Google Sheet, Python |
 | Querying | SQL |
 | Business Intelligence | Power BI |
-| Python Libraries | pandas, NumPy, Matplotlib, Plotly |
-| Analytical Foundation | Statistics, Exploratory Data Analysis, Data Visualization |
+| Programming Language | Python |
+| Analytical Foundation | Data Cleaning, ETL (Extract, Transform, Load), Visualization, Exploratory Data Analysis
+(EDA), Insight Generation, Descriptive Statistics |
 
 ## 📌 Featured Projects
 
@@ -42,7 +43,7 @@ I enjoy turning raw data into meaningful insights through analysis, visualizatio
 
 An Excel-based hospital dashboard project focused on presenting healthcare data through visual reporting.
 
-- **Tool:** Microsoft Excel
+- **Tool:** Advance Microsoft Excel
 - **Repository:** [shastho-care-hospital-dashboard](https://github.com/niloystar003/shastho-care-hospital-dashboard)
 
 <p align="center">
@@ -55,7 +56,7 @@ An Excel-based hospital dashboard project focused on presenting healthcare data 
 
 An Excel-based sales dashboard project for exploring sales and profitability information.
 
-- **Tool:** Microsoft Excel
+- **Tool:** Advance Microsoft Excel
 - **Repository:** [superstore-sales-profitability-analysis](https://github.com/niloystar003/superstore-sales-profitability-analysis)
 
 <p align="center">
