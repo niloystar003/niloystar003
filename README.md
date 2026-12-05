@@ -34,8 +34,7 @@ I enjoy turning raw data into meaningful insights through analysis, visualizatio
 | Querying | SQL |
 | Business Intelligence | Power BI |
 | Programming Language | Python |
-| Analytical Foundation | Data Cleaning, ETL (Extract, Transform, Load), Visualization, Exploratory Data Analysis
-(EDA), Insight Generation, Descriptive Statistics |
+| Analytical Foundation | Data Cleaning, ETL, Visualization, EDA, Insight Generation, Descriptive Statistics |
 
 ## 📌 Featured Projects
 
